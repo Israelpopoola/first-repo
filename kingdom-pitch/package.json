@@ -1,0 +1,21 @@
+{
+  "name": "kingdom-pitch",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Looping pitcher intro cards for Kingdom Pitch (Remotion)",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "render": "remotion render src/index.ts PitcherCard out/pitcher-card.mp4",
+    "still": "remotion still src/index.ts PitcherCard out/still.png --frame=45"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.549",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.549"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "typescript": "^7.0.2"
+  }
+}
